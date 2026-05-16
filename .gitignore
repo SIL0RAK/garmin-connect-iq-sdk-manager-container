@@ -1,0 +1,13 @@
+# Local SDK manager state
+sdk-home/*
+!sdk-home/.gitkeep
+
+# Optional local archive (do not commit by default)
+sdk-manager/*
+!sdk-manager/.gitkeep
+
+# Local environment overrides
+.env
+
+# OS files
+.DS_Store
